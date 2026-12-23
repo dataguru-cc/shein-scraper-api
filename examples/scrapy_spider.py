@@ -2,7 +2,7 @@
 
 Runs DataGuru's SHEIN APIs and prints the JSON they return:
   - SHEIN Product Search: $0.005 per request ($5.00 per 1,000)
-  - SHEIN Product Details: $0.0053 per successful request ($5.30 per 1,000)
+  - SHEIN Product Details: $0.0017 per successful request ($1.70 per 1,000)
 
 Setup:
     pip install -r requirements.txt
