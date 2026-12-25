@@ -1,8 +1,8 @@
 """SHEIN scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's SHEIN APIs and prints the JSON they return:
-  - SHEIN Product Search: $0.005 per request ($5.00 per 1,000)
-  - SHEIN Product Details: $0.0017 per successful request ($1.70 per 1,000)
+  - SHEIN Product Search: $0.0015 per successful request ($1.50 per 1,000)
+  - SHEIN Product Details: $0.0047 per successful request ($4.70 per 1,000)
 
 Setup:
     pip install -r requirements.txt

@@ -2,14 +2,14 @@
 
 Scrape SHEIN with a JSON API. This repo has working Python examples for DataGuru's SHEIN scraper APIs: SHEIN Product Search and SHEIN Product Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0017 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0015 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## SHEIN APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [SHEIN Product Search](#shein-product-search) | Search SHEIN products by keyword and get titles, prices, ratings, categories, images, and product URLs. | $0.005 | [https://dataguru.cc/apis/shein-product-search/](https://dataguru.cc/apis/shein-product-search/) |
-| [SHEIN Product Details](#shein-product-details) | Get SHEIN product details including price, brand, images, variants, specifications, ratings, and breadcrumbs from a product URL or goods id. | $0.0017 | [https://dataguru.cc/apis/shein-product-details/](https://dataguru.cc/apis/shein-product-details/) |
+| [SHEIN Product Search](#shein-product-search) | Search SHEIN products by keyword and get titles, prices, ratings, categories, images, and product URLs. | $0.0015 | [https://dataguru.cc/apis/shein-product-search/](https://dataguru.cc/apis/shein-product-search/) |
+| [SHEIN Product Details](#shein-product-details) | Get SHEIN product details including price, brand, images, variants, specifications, ratings, and breadcrumbs from a product URL or goods id. | $0.0047 | [https://dataguru.cc/apis/shein-product-details/](https://dataguru.cc/apis/shein-product-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search SHEIN products by keyword and get titles, prices, ratings, categories, images, and product URLs.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/shein/products/search`
-- Price: $0.005 per request ($5.00 per 1,000)
+- Price: $0.0015 per successful request ($1.50 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/shein-product-search/
 - Documentation: https://dataguru.cc/documentation/shein-product-search/
@@ -143,7 +143,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get SHEIN product details including price, brand, images, variants, specifications, ratings, and breadcrumbs from a product URL or goods id.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/shein/products/details`
-- Price: $0.0017 per successful request ($1.70 per 1,000)
+- Price: $0.0047 per successful request ($4.70 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/shein-product-details/
 - Documentation: https://dataguru.cc/documentation/shein-product-details/
